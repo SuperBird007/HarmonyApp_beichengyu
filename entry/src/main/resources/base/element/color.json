@@ -1,0 +1,144 @@
+{
+  "color": [
+    {
+      "name": "bg_tab_bar",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "text_tab_selected",
+      "value": "#1C1C1C"
+    },
+    {
+      "name": "text_tab_unselected",
+      "value": "#959595"
+    },
+    {
+      "name": "text_primary",
+      "value": "#1C1C1C"
+    },
+    {
+      "name": "text_secondary",
+      "value": "#FF000000"
+    },
+    {
+      "name": "text_disabled",
+      "value": "#C0C0C0"
+    },
+    {
+      "name": "text_on_primary",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "card_bg",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "bg_button_disabled",
+      "value": "#EBEBEB"
+    },
+    {
+      "name": "border_primary",
+      "value": "#1C1C1C"
+    },
+    {
+      "name": "border_disabled",
+      "value": "#C0C0C0"
+    },
+    {
+      "name": "app_bg",
+      "value": "#F1F3F5"
+    },
+    {
+      "name": "status_success",
+      "value": "#1DBF7B"
+    },
+    {
+      "name": "status_danger",
+      "value": "#FA635F"
+    },
+    {
+      "name": "bg_option_default",
+      "value": "#ffd7eceb"
+    },
+    {
+      "name": "icon_stat_active",
+      "value": "#FFFFFFFF"
+    },
+    {
+      "name": "divider",
+      "value": "#EEEEEE"
+    },
+    {
+      "name": "shadow",
+      "value": "#1A000000"
+    },
+    {
+      "name": "bg_button_secondary",
+      "value": "#808080"
+    },
+    {
+      "name": "text_tertiary",
+      "value": "#999999"
+    },
+
+
+
+
+    {
+      "name": "start_window_background",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "main",
+      "value": "#FFF3D128"
+    },
+    {
+      "name": "tint_main",
+      "value": "#B3E99108"
+    },
+    {
+      "name": "huang",
+      "value": "#FFFAE100"
+    },
+    {
+      "name": "cccc",
+      "value": "#9D9B9B"
+    },
+    {
+      "name": "tint_gray",
+      "value": "#FFE3E0E0"
+    },
+    {
+      "name": "gray_bg",
+      "value": "#F2F2F2"
+    },
+    {
+      "name": "level1_color",
+      "value": "#66F3C1C1"
+    },
+    {
+      "name": "level2_color",
+      "value": "#2AFF7F00"
+    },
+    {
+      "name": "level3_color",
+      "value": "#36FFFF00"
+    },
+    {
+      "name": "level4_color",
+      "value": "#3200FF00"
+    },
+    {
+      "name": "level5_color",
+      "value": "#3900FFFF"
+    },
+    {
+      "name": "level6_color",
+      "value": "#3E0000FF"
+    },
+    {
+      "name": "level7_color",
+      "value": "#348B00FF"
+    }
+  ]
+}

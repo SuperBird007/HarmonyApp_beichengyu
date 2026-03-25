@@ -1,0 +1,84 @@
+{
+  "color": [
+    {
+      "name": "bg_tab_bar",
+      "value": "#1E1E1E"
+    },
+    {
+      "name": "text_tab_selected",
+      "value": "#E1E1E1"
+    },
+    {
+      "name": "text_tab_unselected",
+      "value": "#AFAFAF"
+    },
+    {
+      "name": "text_primary",
+      "value": "#E1E1E1"
+    },
+    {
+      "name": "text_secondary",
+      "value": "#AFAFAF"
+    },
+    {
+      "name": "text_disabled",
+      "value": "#666666"
+    },
+    {
+      "name": "text_on_primary",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "card_bg",
+      "value": "#1E1E1E"
+    },
+    {
+      "name": "bg_button_disabled",
+      "value": "#3A3A3A"
+    },
+    {
+      "name": "border_primary",
+      "value": "#E1E1E1"
+    },
+    {
+      "name": "border_disabled",
+      "value": "#666666"
+    },
+    {
+      "name": "status_success",
+      "value": "#168F5C"
+    },
+    {
+      "name": "status_danger",
+      "value": "#D64541"
+    },
+    {
+      "name": "bg_option_default",
+      "value": "#333333"
+    },
+    {
+      "name": "app_bg",
+      "value": "#121212"
+    },
+    {
+      "name": "icon_stat_active",
+      "value": "#AFAFAF"
+    },
+    {
+      "name": "divider",
+      "value": "#2E2E2E"
+    },
+    {
+      "name": "shadow",
+      "value": "#4D000000"
+    },
+    {
+      "name": "bg_button_secondary",
+      "value": "#4D4D4D"
+    },
+    {
+      "name": "text_tertiary",
+      "value": "#666666"
+    }
+  ]
+}
